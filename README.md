@@ -1,16 +1,20 @@
-## Hi there 👋
+# Madis / Poxmetax
 
-<!--
-**Poxmetax/Poxmetax** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent researcher.
 
-Here are some ideas to get you started:
+## Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[VERA](https://github.com/Poxmetax/vera-lang) — an Apache-2.0 AI-native research
+programming language (prototype). Public work on this account is VERA-related OSS.
+
+Repository: [Poxmetax/vera-lang](https://github.com/Poxmetax/vera-lang)
+
+## Principles
+
+- Prefer claim-less documentation over marketing language.
+- Public open source on this account = VERA only.
+- Private work stays private.
+
+## Contact
+
+Prefer [Issues on vera-lang](https://github.com/Poxmetax/vera-lang/issues).

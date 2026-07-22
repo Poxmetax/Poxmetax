@@ -4,16 +4,13 @@ Independent researcher.
 
 ## Focus
 
-[VERA](https://github.com/Poxmetax/vera-lang) — an Apache-2.0 AI-native research
-programming language (prototype). Public work on this account is VERA-related OSS.
-
-Repository: [Poxmetax/vera-lang](https://github.com/Poxmetax/vera-lang)
+[VERA](https://github.com/Poxmetax/vera-lang) -- Apache-2.0 research
+programming language (prototype).
 
 ## Principles
 
-- Prefer claim-less documentation over marketing language.
-- Public open source on this account = VERA only.
-- Private work stays private.
+- Claim-less documentation over marketing language.
+- Public repositories on this account are VERA-related OSS.
 
 ## Contact
 

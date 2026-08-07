@@ -1,0 +1,17 @@
+{
+  "name": "Poxmetax profile",
+  "install": "cd .cursor/preview && npm ci",
+  "terminals": [
+    {
+      "name": "profile-preview",
+      "command": "cd .cursor/preview && npm run build && PORT=8080 npm run serve",
+      "description": "Renders README.md to a GitHub-styled HTML page and serves it at http://localhost:8080. Run `npm run lint` in .cursor/preview to lint the README."
+    }
+  ],
+  "ports": [
+    {
+      "name": "profile-preview",
+      "port": 8080
+    }
+  ]
+}

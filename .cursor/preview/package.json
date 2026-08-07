@@ -1,0 +1,20 @@
+{
+  "name": "poxmetax-profile-preview",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local lint + preview tooling for the Poxmetax profile README.",
+  "scripts": {
+    "lint": "markdownlint-cli2 \"../../README.md\"",
+    "build": "node render.mjs",
+    "serve": "node serve.mjs",
+    "preview": "npm run build && npm run serve"
+  },
+  "dependencies": {
+    "github-markdown-css": "^5.8.1",
+    "marked": "^15.0.6"
+  },
+  "devDependencies": {
+    "markdownlint-cli2": "^0.23.2"
+  }
+}
